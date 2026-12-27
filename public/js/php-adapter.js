@@ -53,7 +53,7 @@
           event.preventDefault();
           player.src = link.getAttribute('href');
           dialog.showModal();
-          player.play().catch(() => {});
+          player.play().catch(() => { });
         });
       });
       dialog.addEventListener('close', () => {
@@ -66,6 +66,6 @@
       });
     }
     // Remove an interrupted loader after the rest of the page has become available.
-    window.setTimeout(() => document.querySelector('.preloader')?.setAttribute('hidden','hidden'), 8000);
+    window.setTimeout(() => document.querySelector('.preloader')?.setAttribute('hidden', 'hidden'), 8000);
   });
 })();

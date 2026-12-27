@@ -1,26 +1,72 @@
 /* PHP-specific form and local video UI. Core styling remains in custom.css. */
 .form-honeypot {
   position: absolute !important;
-  width: 1px; height: 1px; overflow: hidden;
-  clip-path: inset(50%); white-space: nowrap;
-}
-.newsletter-status { margin: 8px 0 0; font-size: 14px; color: inherit; }
-form button[disabled] { cursor: wait; opacity: .7; }
-.preloader[hidden] { display: none !important; }
-.local-video-dialog {
-  box-sizing: border-box; padding: 0; border: 0; border-radius: 14px;
-  background: var(--deep-forest-green, #102E17); width: min(900px, calc(100vw - 32px)); overflow: hidden;
-}
-.local-video-dialog::backdrop { background: rgba(16, 46, 23, 0.78); }
-.local-video-dialog video { display: block; width: 100%; height: auto; max-height: 80vh; }
-.video-close {
-  position: absolute; z-index: 3; top: 12px; right: 12px;
-  height: 42px; width: 42px; border-radius: 50%; background: rgba(16, 46, 23, 0.85);
-  color: var(--white-color, #fff); border: 1px solid rgba(255, 255, 255, 0.8); font-size: 28px; line-height: 1;
+  width: 1px;
+  height: 1px;
+  overflow: hidden;
+  clip-path: inset(50%);
+  white-space: nowrap;
 }
 
-.form-status:empty, .newsletter-status:empty { display: none; }
-.form-status { margin-top: 14px; }
+.newsletter-status {
+  margin: 8px 0 0;
+  font-size: 14px;
+  color: inherit;
+}
+
+form button[disabled] {
+  cursor: wait;
+  opacity: .7;
+}
+
+.preloader[hidden] {
+  display: none !important;
+}
+
+.local-video-dialog {
+  box-sizing: border-box;
+  padding: 0;
+  border: 0;
+  border-radius: 14px;
+  background: var(--deep-forest-green, #102E17);
+  width: min(900px, calc(100vw - 32px));
+  overflow: hidden;
+}
+
+.local-video-dialog::backdrop {
+  background: rgba(16, 46, 23, 0.78);
+}
+
+.local-video-dialog video {
+  display: block;
+  width: 100%;
+  height: auto;
+  max-height: 80vh;
+}
+
+.video-close {
+  position: absolute;
+  z-index: 3;
+  top: 12px;
+  right: 12px;
+  height: 42px;
+  width: 42px;
+  border-radius: 50%;
+  background: rgba(16, 46, 23, 0.85);
+  color: var(--white-color, #fff);
+  border: 1px solid rgba(255, 255, 255, 0.8);
+  font-size: 28px;
+  line-height: 1;
+}
+
+.form-status:empty,
+.newsletter-status:empty {
+  display: none;
+}
+
+.form-status {
+  margin-top: 14px;
+}
 
 .navbar-brand img {
   max-height: 60px;
@@ -92,8 +138,13 @@ form button[disabled] { cursor: wait; opacity: .7; }
 }
 
 @keyframes satvikBrandsScroll {
-  0% { transform: translateX(0); }
-  100% { transform: translateX(-50%); }
+  0% {
+    transform: translateX(0);
+  }
+
+  100% {
+    transform: translateX(-50%);
+  }
 }
 
 .footer-brand-pill {
@@ -221,6 +272,7 @@ form button[disabled] { cursor: wait; opacity: .7; }
   .footer-trusted-header h2 {
     font-size: 26px;
   }
+
   .footer-stat-item {
     padding: 0 18px;
     border-right: none;
