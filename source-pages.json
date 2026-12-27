@@ -1,0 +1,87 @@
+[
+  {
+    "page": "Home - Main",
+    "published_url": "https://html.awaikenthemes.com/caterix/index.html",
+    "php_file": "public/index.php"
+  },
+  {
+    "page": "Home - Video",
+    "published_url": "https://html.awaikenthemes.com/caterix/index-video.html",
+    "php_file": "public/index-video.php"
+  },
+  {
+    "page": "Home - Slider",
+    "published_url": "https://html.awaikenthemes.com/caterix/index-slider.html",
+    "php_file": "public/index-slider.php"
+  },
+  {
+    "page": "About Us",
+    "published_url": "https://html.awaikenthemes.com/caterix/about.html",
+    "php_file": "public/about.php"
+  },
+  {
+    "page": "Services",
+    "published_url": "https://html.awaikenthemes.com/caterix/services.html",
+    "php_file": "public/services.php"
+  },
+  {
+    "page": "Blog",
+    "published_url": "https://html.awaikenthemes.com/caterix/blog.html",
+    "php_file": "public/blog.php"
+  },
+  {
+    "page": "Service Details",
+    "published_url": "https://html.awaikenthemes.com/caterix/service-single.html",
+    "php_file": "public/service-single.php"
+  },
+  {
+    "page": "Blog Details",
+    "published_url": "https://html.awaikenthemes.com/caterix/blog-single.html",
+    "php_file": "public/blog-single.php"
+  },
+  {
+    "page": "Our Chefs",
+    "published_url": "https://html.awaikenthemes.com/caterix/chef.html",
+    "php_file": "public/chef.php"
+  },
+  {
+    "page": "Chef Details",
+    "published_url": "https://html.awaikenthemes.com/caterix/chef-single.html",
+    "php_file": "public/chef-single.php"
+  },
+  {
+    "page": "Pricing Plan",
+    "published_url": "https://html.awaikenthemes.com/caterix/pricing.html",
+    "php_file": "public/pricing.php"
+  },
+  {
+    "page": "Testimonials",
+    "published_url": "https://html.awaikenthemes.com/caterix/testimonials.html",
+    "php_file": "public/testimonials.php"
+  },
+  {
+    "page": "Image Gallery",
+    "published_url": "https://html.awaikenthemes.com/caterix/image-gallery.html",
+    "php_file": "public/image-gallery.php"
+  },
+  {
+    "page": "Video Gallery",
+    "published_url": "https://html.awaikenthemes.com/caterix/video-gallery.html",
+    "php_file": "public/video-gallery.php"
+  },
+  {
+    "page": "FAQs",
+    "published_url": "https://html.awaikenthemes.com/caterix/faqs.html",
+    "php_file": "public/faqs.php"
+  },
+  {
+    "page": "404",
+    "published_url": "https://html.awaikenthemes.com/caterix/404.html",
+    "php_file": "public/404.php"
+  },
+  {
+    "page": "Contact Us",
+    "published_url": "https://html.awaikenthemes.com/caterix/contact.html",
+    "php_file": "public/contact.php"
+  }
+]

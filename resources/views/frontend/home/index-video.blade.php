@@ -1,0 +1,1352 @@
+@extends('layouts.frontend')
+
+@section('title', 'Home - Video | Satvik Catering')
+
+@section('content')
+<div class="hero hero-video dark-section parallaxie">
+        <!-- Video Start -->
+        <div class="hero-bg-video">
+            <!-- Selfhosted Video Start -->
+            <video autoplay="" muted="muted" playsinline="" loop="" id="myVideo" poster="images/hero-bg-image.jpg"><source src="{{ asset('media/catering-preview.mp4') }}" type="video/mp4"></source></video>
+            <!-- Selfhosted Video End -->
+
+            <!-- Youtube Video Start -->
+            <!-- Youtube Video End -->
+        </div>
+        <!-- Video End -->
+
+
+        <div class="container">
+            <div class="row">
+                <div class="col-xl-7">
+                    <!-- Hero Content Start -->
+                    <div class="hero-content">
+                        <!-- Section Title Start -->
+                        <div class="section-title">
+                            <span class="section-sub-title wow fadeInUp">Catering excellences</span>
+                            <h1 class="text-anime-style-3" data-cursor="-opaque">Creating memorable dining experiences</h1>
+                            <p class="wow fadeInUp" data-wow-delay="0.2s" style="animation-delay: 0.2s;">From intimate gatherings to grand celebrations, we deliver delicious food, elegant presentation, and seamless service tailored to your needs.</p>
+                        </div>
+                        <!-- Section Title End -->
+
+                        <!-- Hero Content Body Start -->
+                        <div class="hero-content-body wow fadeInUp" data-wow-delay="0.4s" style="animation-delay: 0.4s;">
+                            <!-- Hero Button Start -->
+                            <div class="hero-btn">
+                                <a href="{{ route('contact') }}" class="btn-default btn-highlighted">Get Started</a>
+                            </div>
+                            <!-- Hero Button End -->
+                        </div>
+                        <!-- Hero Content Body End -->
+
+                        <!-- Hero Counter Item List Start -->
+                        <div class="hero-counter-list wow fadeInUp">
+                            <!-- Hero Counter Item Start -->
+                            <div class="hero-counter-item">
+                                <div class="icon-box">
+                                    <img src="{{ asset('images/icon-hero-counter-item-1.svg') }}" alt="">
+                                </div>
+                                <div class="hero-counter-item-content">
+                                    <h2>
+<span class="counter">1000</span>+</h2>
+                                    <p>Events Served</p>
+                                </div>
+                            </div>
+                            <!-- Hero Counter Item End -->
+
+                            <!-- Hero Counter Item Start -->
+                            <div class="hero-counter-item">
+                                <div class="icon-box">
+                                    <img src="{{ asset('images/icon-hero-counter-item-2.svg') }}" alt="">
+                                </div>
+                                <div class="hero-counter-item-content">
+                                    <h2>
+<span class="counter">500</span>+</h2>
+                                    <p>Happy Clients</p>
+                                </div>
+                            </div>
+                            <!-- Hero Counter Item End -->
+
+                            <!-- Hero Counter Item Start -->
+                            <div class="hero-counter-item">
+                                <div class="icon-box">
+                                    <img src="{{ asset('images/icon-hero-counter-item-3.svg') }}" alt="">
+                                </div>
+                                <div class="hero-counter-item-content">
+                                    <h2>
+<span class="counter">10</span>+</h2>
+                                    <p>Years Experience</p>
+                                </div>
+                            </div>
+                            <!-- Hero Counter Item End -->
+                        </div>
+                        <!-- Hero Counter Item List End -->
+                    </div>
+                    <!-- Hero Content End -->
+                </div>
+            </div>
+        </div>
+    </div>
+
+<div class="about-us">
+        <div class="container">
+            <div class="row">
+                <div class="col-xl-6">
+                    <!-- About Us Image Box Start -->
+                    <div class="about-us-image-box wow fadeInUp">
+                        <!-- About Image Start -->
+                        <div class="about-us-image">
+                            <figure class="image-anime">
+                                <img src="{{ asset('images/about-us-image.jpg') }}" alt="">
+                            </figure>
+                        </div>
+                        <!-- About Image End -->
+
+                        <!-- About Video Image Start -->
+                        <div class="about-video-image">
+                            <figure>
+                                <img src="{{ asset('images/about-video-image.jpg') }}" alt="">
+                            </figure>
+
+                            <!-- Video Play Button Start -->
+                            <div class="video-play-button" data-cursor-text="Play">
+                                <a href="{{ asset('media/catering-preview.mp4') }}" class="popup-video" aria-label="Play catering video preview">
+                                    <span class="bg-effect"><i class="fa-solid fa-play"></i></span>
+                                </a>
+                            </div>
+                            <!-- Video Play Button End -->
+                        </div>
+                        <!-- About Video Image End -->
+                    </div>
+                    <!-- About Us Image Box End -->
+                </div>
+
+                <div class="col-xl-6">
+                    <!-- About Us Content Start -->
+                    <div class="about-us-content">
+                        <!-- Section Title Start -->
+                        <div class="section-title">
+                            <span class="section-sub-title wow fadeInUp">About Us</span>
+                            <h2 class="text-anime-style-3" data-cursor="-opaque">Where culinary excellence meets elegant events</h2>
+                            <p class="wow fadeInUp" data-wow-delay="0.2s" style="animation-delay: 0.2s;">We are a dedicated catering service committed to delivering exceptional food and seamless event experiences.</p>
+                        </div>
+                        <!-- Section Title End -->
+
+                        <!-- About Item List Start -->
+                        <div class="about-us-items-list wow fadeInUp" data-wow-delay="0.4s" style="animation-delay: 0.4s;">
+                            <!-- About Item Start -->
+                            <div class="about-us-item">
+                                <div class="about-us-item-header">
+                                    <div class="icon-box">
+                                        <img src="{{ asset('images/icon-about-item-1.svg') }}" alt="">
+                                    </div>
+                                    <div class="about-us-item-title">
+                                        <h3>Fresh Ingredients</h3>
+                                    </div>
+                                </div>
+                                <div class="about-us-item-content">
+                                    <p>We use fresh ingredients for rich flavor and quality.</p>
+                                </div>
+                            </div>
+                            <!-- About Item End -->
+
+                            <!-- About Item Start -->
+                            <div class="about-us-item">
+                                <div class="about-us-item-header">
+                                    <div class="icon-box">
+                                        <img src="{{ asset('images/icon-about-item-2.svg') }}" alt="">
+                                    </div>
+                                    <div class="about-us-item-title">
+                                        <h3>Fresh Ingredients</h3>
+                                    </div>
+                                </div>
+                                <div class="about-us-item-content">
+                                    <p>We use fresh ingredients for rich flavor and quality.</p>
+                                </div>
+                            </div>
+                            <!-- About Item End -->
+                        </div>
+                        <!-- About Item List End -->
+
+                        <!-- About Us Content List Start -->
+                        <div class="about-us-content-list wow fadeInUp" data-wow-delay="0.6s" style="animation-delay: 0.6s;">
+                            <ul>
+                                <li>Delicious dishes prepared fresh for every occasion</li>
+                                <li>Flexible catering solutions designed around your needs</li>
+                            </ul>
+                        </div>
+                        <!-- About Us Content List End -->
+
+                        <!-- About Us Body Start -->
+                        <div class="about-us-content-footer wow fadeInUp" data-wow-delay="0.8s" style="animation-delay: 0.8s;">
+                            <!-- About Us Button Start -->
+                            <div class="about-us-btn">
+                                <a href="{{ route('about') }}" class="btn-default">More about us</a>
+                            </div>
+                            <!-- About Us Button End -->
+
+                            <!-- About Client Box Start -->
+                            <div class="about-client-box">
+                                <!-- Satisfy Client Images Start -->
+                                <div class="satisfy-client-images">
+                                    <div class="satisfy-client-image">
+                                        <figure class="image-anime">
+                                            <img src="{{ asset('images/author-1.jpg') }}" alt="">
+                                        </figure>
+                                    </div>
+                                    <div class="satisfy-client-image">
+                                        <figure class="image-anime">
+                                            <img src="{{ asset('images/author-2.jpg') }}" alt="">
+                                        </figure>
+                                    </div>
+                                    <div class="satisfy-client-image">
+                                        <figure class="image-anime">
+                                            <img src="{{ asset('images/author-3.jpg') }}" alt="">
+                                        </figure>
+                                    </div>
+                                </div>
+                                <!-- Satisfy Client Images End -->
+
+                                <!-- About Client Content Start -->
+                                <div class="about-client-content">
+                                    <h2>
+<i class="fa-solid fa-star"></i><span class="counter">4.9</span>
+</h2>
+                                    <p>Average Rating</p>
+                                </div>
+                                <!-- About Client Content End -->
+                            </div>
+                            <!-- About Client Box End -->
+                        </div>
+                        <!-- About Us Body End -->
+                    </div>
+                    <!-- About Us Content End -->
+                </div>
+            </div>
+        </div>
+    </div>
+
+<div class="our-services dark-section">
+        <div class="container">
+            <div class="row section-row">
+                <div class="col-lg-12">
+                    <!-- Section Title Start -->
+                    <div class="section-title section-title-center">
+                        <span class="section-sub-title wow fadeInUp">Our Services</span>
+                        <h2 class="text-anime-style-3" data-cursor="-opaque">Premium catering crafted for every occasions</h2>
+                    </div>
+                    <!-- Section Title End -->
+                </div>
+            </div>
+
+            <div class="row">
+                <div class="col-xl-3 col-md-6">
+                    <!-- Service Item Start -->
+                    <div class="service-item wow fadeInUp">
+                        <div class="service-item-image">
+                            <a href="{{ route('service.single') }}" data-cursor-text="View">
+                                <figure class="image-anime">
+                                    <img src="{{ asset('images/service-image-1.jpg') }}" alt="">
+                                </figure>
+                            </a>
+                        </div>
+                        <div class="service-item-content">
+                            <h2><a href="{{ route('service.single') }}">Wedding Catering</a></h2> 
+                            <p>Delicious catering tailored for every special event</p>
+                        </div>
+                    </div>
+                    <!-- Service Item End -->
+                </div>
+
+                <div class="col-xl-3 col-md-6">
+                    <!-- Service Item Start -->
+                    <div class="service-item wow fadeInUp" data-wow-delay="0.2s" style="animation-delay: 0.2s;">
+                        <div class="service-item-image">
+                            <a href="{{ route('service.single') }}" data-cursor-text="View">
+                                <figure class="image-anime">
+                                    <img src="{{ asset('images/service-image-2.jpg') }}" alt="">
+                                </figure>
+                            </a>
+                        </div>
+                        <div class="service-item-content">
+                            <h2><a href="{{ route('service.single') }}">Corporate Catering</a></h2> 
+                            <p>Professional catering solutions for conferences, and events.</p>
+                        </div>
+                    </div>
+                    <!-- Service Item End -->
+                </div>
+
+                <div class="col-xl-3 col-md-6">
+                    <!-- Service Item Start -->
+                    <div class="service-item wow fadeInUp" data-wow-delay="0.4s" style="animation-delay: 0.4s;">
+                        <div class="service-item-image">
+                            <a href="{{ route('service.single') }}" data-cursor-text="View">
+                                <figure class="image-anime">
+                                    <img src="{{ asset('images/service-image-3.jpg') }}" alt="">
+                                </figure>
+                            </a>
+                        </div>
+                        <div class="service-item-content">
+                            <h2><a href="{{ route('service.single') }}">Private Party Catering</a></h2> 
+                            <p>Perfect for anniversaries, and family events options.</p>
+                        </div>
+                    </div>
+                    <!-- Service Item End -->
+                </div>
+
+                <div class="col-xl-3 col-md-6">
+                    <!-- Service Item Start -->
+                    <div class="service-item wow fadeInUp" data-wow-delay="0.6s" style="animation-delay: 0.6s;">
+                        <div class="service-item-image">
+                            <a href="{{ route('service.single') }}" data-cursor-text="View">
+                                <figure class="image-anime">
+                                    <img src="{{ asset('images/service-image-4.jpg') }}" alt="">
+                                </figure>
+                            </a>
+                        </div>
+                        <div class="service-item-content">
+                            <h2><a href="{{ route('service.single') }}">Event &amp; Outdoor Catering</a></h2> 
+                            <p>Complete catering setup for large event, and celebrations.</p>
+                        </div>
+                    </div>
+                    <!-- Service Item End -->
+                </div>
+
+                <div class="col-lg-12">
+                    <!-- Section Footer Text Start -->
+                    <div class="section-footer-text section-satisfy-img wow fadeInUp" data-wow-delay="0.8s" style="animation-delay: 0.8s;">
+                        <!-- Satisfy Client Images Start -->
+                        <div class="satisfy-client-images">
+                            <div class="satisfy-client-image">
+                                <figure class="image-anime">
+                                    <img src="{{ asset('images/author-1.jpg') }}" alt="">
+                                </figure>
+                            </div>
+                            <div class="satisfy-client-image add-more">
+                                <img src="{{ asset('images/icon-phone-white.svg') }}" alt="">
+                            </div>
+                        </div>
+                        <!-- Satisfy Client Images End -->    
+                        <p>Your perfect catering experience starts with us. <a href="{{ route('services') }}">View our all services.</a></p>
+                    </div>
+                    <!-- Section Footer Text End -->
+                </div>
+            </div>
+        </div>
+    </div>
+
+<div class="why-choose-us">
+        <div class="container">
+            <div class="row">
+                <div class="col-xl-6">
+                    <!-- Why Choose Content Start -->
+                    <div class="why-choose-content">
+                        <!-- Section Title Start -->
+                        <div class="section-title">
+                            <span class="section-sub-title wow fadeInUp">Why Choose Us</span>
+                            <h2 class="text-anime-style-3" data-cursor="-opaque">The perfect choice for your catering needs</h2>
+                            <p class="wow fadeInUp" data-wow-delay="0.2s" style="animation-delay: 0.2s;">We go beyond just food—offering premium quality, seamless service, and unforgettable experiences for every event.</p>
+                        </div>
+                        <!-- Section Title End -->
+
+                        <!-- why-choose Accordion Start -->
+                        <div class="why-choose-accordion" id="wc_accordion">
+                            <!-- why-choose Accordion Item Start -->
+                            <div class="accordion-item wow fadeInUp">
+                                <h2 class="accordion-header" id="wc_heading1">
+                                    <button class="accordion-button" type="button" data-bs-toggle="collapse" data-bs-target="#wc_collapse1" aria-expanded="true" aria-controls="wc_collapse1">
+                                        <img src="{{ asset('images/icon-why-choose-accordion-1.svg') }}" alt=""> Professional Service Team
+                                    </button>
+                                </h2>
+                                <div id="wc_collapse1" class="accordion-collapse collapse show" role="region" aria-labelledby="wc_heading1" data-bs-parent="#wc_accordion">
+                                    <div class="accordion-body">
+                                        <p>Our experienced highly trained team is dedicated to delivering seamless coordination, attentive service &amp; a polished dining experience ensuring every guest feels valued and every moment of your event runs effortlessly.</p>
+                                    </div>
+                                </div>
+                            </div>
+                            <!-- why-choose Accordion Item End -->
+
+                            <!-- why-choose Accordion Item Start -->
+                            <div class="accordion-item wow fadeInUp" data-wow-delay="0.2s" style="animation-delay: 0.2s;">
+                                <h2 class="accordion-header" id="wc_heading2">
+                                    <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#wc_collapse2" aria-expanded="false" aria-controls="wc_collapse2">
+                                        <img src="{{ asset('images/icon-why-choose-accordion-2.svg') }}" alt=""> On-Time Delivery &amp; Setup
+                                    </button>
+                                </h2>
+                                <div id="wc_collapse2" class="accordion-collapse collapse" role="region" aria-labelledby="wc_heading2" data-bs-parent="#wc_accordion">
+                                    <div class="accordion-body">
+                                        <p>Our experienced highly trained team is dedicated to delivering seamless coordination, attentive service &amp; a polished dining experience ensuring every guest feels valued and every moment of your event runs effortlessly.</p>
+                                    </div>
+                                </div>
+                            </div>
+                            <!-- why-choose Accordion Item End -->
+
+                            <!-- why-choose Accordion Item Start -->
+                            <div class="accordion-item wow fadeInUp" data-wow-delay="0.4s" style="animation-delay: 0.4s;">
+                                <h2 class="accordion-header" id="wc_heading3">
+                                    <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#wc_collapse3" aria-expanded="false" aria-controls="wc_collapse3">
+                                        <img src="{{ asset('images/icon-why-choose-accordion-3.svg') }}" alt=""> Affordable Packages
+                                    </button>
+                                </h2>
+                                <div id="wc_collapse3" class="accordion-collapse collapse" role="region" aria-labelledby="wc_heading3" data-bs-parent="#wc_accordion">
+                                    <div class="accordion-body">
+                                        <p>Our experienced highly trained team is dedicated to delivering seamless coordination, attentive service &amp; a polished dining experience ensuring every guest feels valued and every moment of your event runs effortlessly.</p>
+                                    </div>
+                                </div>
+                            </div>
+                            <!-- why-choose Accordion Item End -->
+                        </div>
+                        <!-- why-choose Accordion End -->
+                    </div>
+                    <!-- Why Choose Content End -->
+                </div>
+
+                <div class="col-xl-6">
+                    <!-- Why Choose Image Start -->
+                    <div class="why-choose-image">
+                        <figure class="image-anime reveal">
+                            <img src="{{ asset('images/why-choose-image.jpg') }}" alt="">
+                        </figure>
+                    </div>
+                    <!-- Why Choose Image End -->
+                </div>
+            </div>
+        </div>
+    </div>
+
+<div class="intro-video-box">
+        <div class="container-fluid">
+            <div class="row no-gutters">
+                <div class="col-lg-12">
+                    <!-- Intro Video Start -->
+                    <div class="intro-video">
+                        <!-- Intro Video Image Start -->
+                        <div class="intro-video-image">
+                            <figure>
+                                <img src="{{ asset('images/intro-video-image.jpg') }}" alt="">
+                            </figure>
+                        </div>
+                        <!-- Intro Video Image End -->
+
+                        <!-- Video Play Button Start -->
+                        <div class="video-play-button" data-cursor-text="Play">
+                            <a href="{{ asset('media/catering-preview.mp4') }}" class="popup-video" aria-label="Play catering video preview">
+                                <span class="bg-effect"><i class="fa-solid fa-play"></i></span>
+                            </a>
+                        </div>
+                        <!-- Video Play Button End -->
+                    </div>
+                    <!-- Intro Video End -->
+                </div>
+            </div>
+        </div>
+    </div>
+
+<div class="our-chefs">
+        <div class="container">
+            <div class="row section-row">
+                <div class="col-lg-12">
+                    <!-- Section Title Start -->
+                    <div class="section-title section-title-center">
+                        <span class="section-sub-title wow fadeInUp">Our Chefs</span>
+                        <h2 class="text-anime-style-3" data-cursor="-opaque">Meet the team behind every delicious event</h2>
+                    </div>
+                    <!-- Section Title End -->
+                </div>
+            </div>
+
+            <div class="row">
+                <div class="col-xl-3 col-md-6">
+                    <!-- Chef Item Start -->
+                    <div class="chef-item wow fadeInUp">
+                        <div class="chef-item-image">
+                            <a href="{{ route('chef.single') }}" data-cursor-text="View">
+                                <figure class="image-anime">
+                                    <img src="{{ asset('images/chef-1.jpg') }}" alt="">
+                                </figure>
+                            </a>
+                        </div>
+                        <div class="chef-item-content">
+                            <h2><a href="{{ route('chef.single') }}">Daniel Carter</a></h2>
+                            <p>Executive Chef</p>
+                        </div>
+                    </div>
+                    <!-- Chef Item End -->
+                </div>
+
+                <div class="col-xl-3 col-md-6">
+                    <!-- Chef Item Start -->
+                    <div class="chef-item wow fadeInUp" data-wow-delay="0.2s" style="animation-delay: 0.2s;">
+                        <div class="chef-item-image">
+                            <a href="{{ route('chef.single') }}" data-cursor-text="View">
+                                <figure class="image-anime">
+                                    <img src="{{ asset('images/chef-2.jpg') }}" alt="">
+                                </figure>
+                            </a>
+                        </div>
+                        <div class="chef-item-content">
+                            <h2><a href="{{ route('chef.single') }}">Emily Roberts</a></h2>
+                            <p>Sous Chef</p>
+                        </div>
+                    </div>
+                    <!-- Chef Item End -->
+                </div>
+
+                <div class="col-xl-3 col-md-6">
+                    <!-- Chef Item Start -->
+                    <div class="chef-item wow fadeInUp" data-wow-delay="0.4s" style="animation-delay: 0.4s;">
+                        <div class="chef-item-image">
+                            <a href="{{ route('chef.single') }}" data-cursor-text="View">
+                                <figure class="image-anime">
+                                    <img src="{{ asset('images/chef-3.jpg') }}" alt="">
+                                </figure>
+                            </a>
+                        </div>
+                        <div class="chef-item-content">
+                            <h2><a href="{{ route('chef.single') }}">Michael Adams</a></h2>
+                            <p>Pastry Chef</p>
+                        </div>
+                    </div>
+                    <!-- Chef Item End -->
+                </div>
+
+                <div class="col-xl-3 col-md-6">
+                    <!-- Chef Item Start -->
+                    <div class="chef-item wow fadeInUp" data-wow-delay="0.6s" style="animation-delay: 0.6s;">
+                        <div class="chef-item-image">
+                            <a href="{{ route('chef.single') }}" data-cursor-text="View">
+                                <figure class="image-anime">
+                                    <img src="{{ asset('images/chef-4.jpg') }}" alt="">
+                                </figure>
+                            </a>
+                        </div>
+                        <div class="chef-item-content">
+                            <h2><a href="{{ route('chef.single') }}">Sophia Turner</a></h2>
+                            <p>Cuisine Specialist</p>
+                        </div>
+                    </div>
+                    <!-- Chef Item End -->
+                </div>
+
+                <div class="col-lg-12">
+                    <!-- Section Footer Text Start -->
+                    <div class="section-footer-text section-satisfy-img wow fadeInUp" data-wow-delay="0.8s" style="animation-delay: 0.8s;">
+                        <!-- Satisfy Client Images Start -->
+                        <div class="satisfy-client-images">
+                            <div class="satisfy-client-image">
+                                <figure class="image-anime">
+                                    <img src="{{ asset('images/author-1.jpg') }}" alt="">
+                                </figure>
+                            </div>
+                            <div class="satisfy-client-image add-more">
+                                <img src="{{ asset('images/icon-phone-white.svg') }}" alt="">
+                            </div>
+                        </div>
+                        <!-- Satisfy Client Images End -->    
+                        <p>Your perfect catering experience starts with us. <a href="{{ route('chef') }}">View our all chef.</a></p>
+                    </div>
+                    <!-- Section Footer Text End -->
+                </div>
+            </div>
+        </div>
+    </div>
+
+<div class="how-it-work dark-section">
+        <div class="container">
+            <div class="row section-row align-items-center">
+                <div class="col-xl-6">
+                    <!-- Section Title Start -->
+                    <div class="section-title">
+                        <span class="section-sub-title wow fadeInUp">How It Works</span>
+                        <h2 class="text-anime-style-3" data-cursor="-opaque">Simple process for perfect event catering</h2>
+                    </div>
+                    <!-- Section Title End -->
+                </div>
+
+                <div class="col-xl-6">
+                    <!-- Section Content Button Start -->
+                    <div class="section-content-btn">
+                        <!-- Section Title Content Start -->
+                        <div class="section-title-content wow fadeInUp" data-wow-delay="0.2s" style="animation-delay: 0.2s;">
+                            <p>We simplify catering with clear steps, expert planning, quality food preparation, and professional service to make your event truly stress-free.</p>
+                        </div>
+                        <!-- Section Title Content End -->
+
+                        <!-- Section Title Button Start -->
+                         <div class="section-btn wow fadeInUp" data-wow-delay="0.4s" style="animation-delay: 0.4s;">
+                            <a href="{{ route('contact') }}" class="btn-default btn-highlighted">Get Started</a>
+                         </div>
+                        <!-- Section Title Button End -->
+                    </div>
+                    <!-- Section Content Button End -->
+                </div>
+            </div>
+
+            <div class="row">
+                <div class="col-xl-4 col-md-6">
+                    <!-- How Work Item Start -->
+                    <div class="how-work-item wow fadeInUp">
+                        <div class="how-work-item-image">
+                            <figure>
+                                <img src="{{ asset('images/how-it-work-image-1.jpg') }}" alt="">
+                            </figure>
+                        </div>
+                        <div class="how-work-item-content">
+                            <span>Step 01</span>
+                            <h3>Share Your Details</h3>
+                            <p>Tell us about your event, guest preference specific catering requirements.</p>
+                        </div>
+                    </div>
+                    <!-- How Work Item End -->
+                </div>
+
+                <div class="col-xl-4 col-md-6">
+                    <!-- How Work Item Start -->
+                    <div class="how-work-item wow fadeInUp" data-wow-delay="0.2s" style="animation-delay: 0.2s;">
+                        <div class="how-work-item-image">
+                            <figure>
+                                <img src="{{ asset('images/how-it-work-image-2.jpg') }}" alt="">
+                            </figure>
+                        </div>
+                        <div class="how-work-item-content">
+                            <span>Step 02</span>
+                            <h3>Customize Your Menu</h3>
+                            <p>Select or personalize dishes that perfectly match your taste, event style &amp; budget.</p>
+                        </div>
+                    </div>
+                    <!-- How Work Item End -->
+                </div>
+
+                <div class="col-xl-4 col-md-6">
+                    <!-- How Work Item Start -->
+                    <div class="how-work-item wow fadeInUp" data-wow-delay="0.4s" style="animation-delay: 0.4s;">
+                        <div class="how-work-item-image">
+                            <figure>
+                                <img src="{{ asset('images/how-it-work-image-3.jpg') }}" alt="">
+                            </figure>
+                        </div>
+                        <div class="how-work-item-content">
+                            <span>Step 03</span>
+                            <h3>We Prepare &amp; Serve</h3>
+                            <p>Our team handle for food preparation to setup presentation professional service.</p>
+                        </div>
+                    </div>
+                    <!-- How Work Item End -->
+                </div>
+
+                <div class="col-lg-12">
+                    <!-- Section Footer Text Start -->
+                    <div class="section-footer-text section-satisfy-img wow fadeInUp" data-wow-delay="0.8s" style="animation-delay: 0.8s;">
+                        <!-- Satisfy Client Images Start -->
+                        <div class="satisfy-client-images">
+                            <div class="satisfy-client-image">
+                                <figure class="image-anime">
+                                    <img src="{{ asset('images/author-1.jpg') }}" alt="">
+                                </figure>
+                            </div>
+                            <div class="satisfy-client-image add-more">
+                                <img src="{{ asset('images/icon-phone-white.svg') }}" alt="">
+                            </div>
+                        </div>
+                        <!-- Satisfy Client Images End -->    
+                        <p>Your perfect catering experience starts with us. <a href="{{ route('contact') }}">Contact Us</a></p>
+                    </div>
+                    <!-- Section Footer Text End -->
+                </div>
+            </div>
+        </div>
+    </div>
+
+<div class="our-testimonials">
+        <div class="container">
+            <div class="row section-row">
+                <div class="col-lg-12">
+                    <!-- Section Title Start -->
+                    <div class="section-title section-title-center">
+                        <span class="section-sub-title wow fadeInUp">Testimonials</span>
+                        <h2 class="text-anime-style-3" data-cursor="-opaque">What our customer say about our catering services</h2>
+                    </div>
+                    <!-- Section Title End -->
+                </div>
+            </div>
+
+            <div class="row">
+                <div class="col-xl-4 col-md-5">
+                    <!-- Testimonials Image Box Start -->
+                    <div class="testimonials-image-box wow fadeInUp">
+                        <!-- Testimonials Image Start -->
+                        <div class="testimonials-image">
+                            <figure class="image-anime">
+                                <img src="{{ asset('images/our-testimonials-image.jpg') }}" alt="">
+                            </figure>
+                        </div>
+                        <!-- Testimonials Image End -->
+
+                        <!-- Testimonials Client Box Start -->
+                        <div class="testimonials-client-box">
+                            <div class="testimonials-client-header">
+                                <!-- Satisfy Client Images Start -->
+                                <div class="satisfy-client-images">
+                                    <div class="satisfy-client-image">
+                                        <figure class="image-anime">
+                                            <img src="{{ asset('images/author-1.jpg') }}" alt="">
+                                        </figure>
+                                    </div>
+                                    <div class="satisfy-client-image">
+                                        <figure class="image-anime">
+                                            <img src="{{ asset('images/author-2.jpg') }}" alt="">
+                                        </figure>
+                                    </div>
+                                    <div class="satisfy-client-image">
+                                        <figure class="image-anime">
+                                            <img src="{{ asset('images/author-3.jpg') }}" alt="">
+                                        </figure>
+                                    </div>
+                                </div>
+                                <!-- Satisfy Client Images End -->
+
+                                <div class="testimonials-client-counter">
+                                    <h2>
+<span class="counter">326</span>K+</h2>
+                                </div>
+                            </div>
+                            <div class="testimonials-client-content">
+                                <p>Our Happy Customer</p>
+                            </div>
+                        </div>
+                        <!-- Testimonials Client Box End -->
+                    </div>
+                    <!-- Testimonials Image Box End -->
+                </div>
+
+                <div class="col-xl-8 col-md-7">
+                    <!-- Testimonials Slider Start -->
+                    <div class="testimonials-slider">
+                        <div class="swiper">
+                            <div class="swiper-wrapper" data-cursor-text="Drag">
+                                <div class="swiper-slide">
+                                    <!-- Testimonials Item Start -->
+                                    <div class="testimonials-item">
+                                        <div class="testimonials-item-rating">
+                                            <i class="fa-solid fa-star"></i>
+                                            <i class="fa-solid fa-star"></i>
+                                            <i class="fa-solid fa-star"></i>
+                                            <i class="fa-solid fa-star"></i>
+                                            <i class="fa-solid fa-star"></i>
+                                        </div>
+                                        <div class="testimonials-item-body">
+                                            <div class="testimonials-item-content">
+                                                <p>“We hired this catering team for our wedding, and everything exceeded expectations. The food was absolutely delicious, beautifully presented, and served on time.”</p>
+                                            </div>
+                                            <div class="testimonials-item-author-box">
+                                                <div class="testimonials-item-author">
+                                                    <div class="testimonials-item-author-image">
+                                                        <figure>
+                                                            <img src="{{ asset('images/author-1.jpg') }}" alt="">
+                                                        </figure>
+                                                    </div>
+                                                    <div class="testimonials-item-author-content">
+                                                        <h2>Emily Carter</h2>
+                                                        <p>Event Manager</p>
+                                                    </div>
+                                                </div>
+                                                <div class="testimonial-item-quote">
+                                                    <img src="{{ asset('images/testimonial-quote.svg') }}" alt="">
+                                                </div>
+                                            </div>
+                                        </div>
+                                    </div>
+                                    <!-- Testimonials Item End -->
+                                </div>
+                                <div class="swiper-slide">
+                                    <!-- Testimonials Item Start -->
+                                    <div class="testimonials-item">
+                                        <div class="testimonials-item-rating">
+                                            <i class="fa-solid fa-star"></i>
+                                            <i class="fa-solid fa-star"></i>
+                                            <i class="fa-solid fa-star"></i>
+                                            <i class="fa-solid fa-star"></i>
+                                            <i class="fa-solid fa-star"></i>
+                                        </div>
+                                        <div class="testimonials-item-body">
+                                            <div class="testimonials-item-content">
+                                                <p>“We hired this catering team for our wedding, and everything exceeded expectations. The food was absolutely delicious, beautifully presented, and served on time.”</p>
+                                            </div>
+                                            <div class="testimonials-item-author-box">
+                                                <div class="testimonials-item-author">
+                                                    <div class="testimonials-item-author-image">
+                                                        <figure>
+                                                            <img src="{{ asset('images/author-2.jpg') }}" alt="">
+                                                        </figure>
+                                                    </div>
+                                                    <div class="testimonials-item-author-content">
+                                                        <h2>Daniel Brooks</h2>
+                                                        <p>Business Owner</p>
+                                                    </div>
+                                                </div>
+                                                <div class="testimonial-item-quote">
+                                                    <img src="{{ asset('images/testimonial-quote.svg') }}" alt="">
+                                                </div>
+                                            </div>
+                                        </div>
+                                    </div>
+                                    <!-- Testimonials Item End -->
+                                </div>
+                                <div class="swiper-slide">
+                                    <!-- Testimonials Item Start -->
+                                    <div class="testimonials-item">
+                                        <div class="testimonials-item-rating">
+                                            <i class="fa-solid fa-star"></i>
+                                            <i class="fa-solid fa-star"></i>
+                                            <i class="fa-solid fa-star"></i>
+                                            <i class="fa-solid fa-star"></i>
+                                            <i class="fa-solid fa-star"></i>
+                                        </div>
+                                        <div class="testimonials-item-body">
+                                            <div class="testimonials-item-content">
+                                                <p>“We hired this catering team for our wedding, and everything exceeded expectations. The food was absolutely delicious, beautifully presented, and served on time.”</p>
+                                            </div>
+                                            <div class="testimonials-item-author-box">
+                                                <div class="testimonials-item-author">
+                                                    <div class="testimonials-item-author-image">
+                                                        <figure>
+                                                            <img src="{{ asset('images/author-3.jpg') }}" alt="">
+                                                        </figure>
+                                                    </div>
+                                                    <div class="testimonials-item-author-content">
+                                                        <h2>Olivia Carter</h2>
+                                                        <p>Event Coordinator</p>
+                                                    </div>
+                                                </div>
+                                                <div class="testimonial-item-quote">
+                                                    <img src="{{ asset('images/testimonial-quote.svg') }}" alt="">
+                                                </div>
+                                            </div>
+                                        </div>
+                                    </div>
+                                    <!-- Testimonials Item End -->
+                                </div>
+                                </div>
+                        </div>
+                    </div>
+                    <!-- Testimonials Slider End -->
+                </div>
+
+                <div class="col-lg-12">
+                    <!-- Section Footer Text Start -->
+                    <div class="section-footer-text section-satisfy-img wow fadeInUp" data-wow-delay="0.2s" style="animation-delay: 0.2s;">
+                        <!-- Satisfy Client Images Start -->
+                        <div class="satisfy-client-images">
+                            <div class="satisfy-client-image">
+                                <figure class="image-anime">
+                                    <img src="{{ asset('images/author-1.jpg') }}" alt="">
+                                </figure>
+                            </div>
+                            <div class="satisfy-client-image add-more">
+                                <img src="{{ asset('images/icon-phone-white.svg') }}" alt="">
+                            </div>
+                        </div>
+                        <!-- Satisfy Client Images End -->    
+                        <p>From menu planning to flawless service - <a href="{{ route('testimonials') }}">we create catering experiences you can trust.</a></p>
+                        <ul class="section-footer-border-list">
+                            <li>
+                                <b><span class="counter">4.9</span></b>
+                                <i class="fa-solid fa-star"></i>
+                                <i class="fa-solid fa-star"></i>
+                                <i class="fa-solid fa-star"></i>
+                                <i class="fa-solid fa-star"></i>
+                                <i class="fa-solid fa-star"></i>
+                            </li>
+                            <li>Trusted By <b>2,000+</b> Users</li>
+                        </ul>
+                    </div>
+                    <!-- Section Footer Text End -->
+                </div>
+            </div>
+        </div>
+    </div>
+
+<div class="our-gallery dark-section">
+        <div class="container">
+            <div class="row section-row align-items-center">
+                <div class="col-xl-6">
+                    <!-- Section Title Start -->
+                    <div class="section-title">
+                        <span class="section-sub-title wow fadeInUp">Photo Gallery</span>
+                        <h2 class="text-anime-style-3" data-cursor="-opaque">Captured moments from our catering events</h2>
+                    </div>
+                    <!-- Section Title End -->
+                </div>
+
+                <div class="col-xl-6">
+                    <!-- Section Content Button Start -->
+                    <div class="section-content-btn">
+                        <!-- Section Title Content Start -->
+                        <div class="section-title-content wow fadeInUp" data-wow-delay="0.2s" style="animation-delay: 0.2s;">
+                            <p>We simplify catering with clear steps, expert planning, quality food preparation, and professional service to make your event truly stress-free.</p>
+                        </div>
+                        <!-- Section Title Content End -->
+
+                        <!-- Section Button Start -->
+                        <div class="section-btn wow fadeInUp" data-wow-delay="0.4s" style="animation-delay: 0.4s;">
+                            <a href="{{ route('image.gallery') }}" class="btn-default btn-highlighted">View Imgae Gallery</a>
+                        </div>
+                        <!-- Section Button End -->
+                    </div>
+                    <!-- Section Content Button End -->
+                </div>
+            </div>
+
+            <div class="row">
+                <div class="col-lg-12">
+                    <!-- Photo Gallery Slider Start -->
+                    <div class="photo-gallery-slider gallery-items page-gallery-box">
+                        <div class="swiper">
+                            <div class="swiper-wrapper">
+                                <div class="swiper-slide">
+                                    <!-- Image Gallery start -->
+                                    <div class="photo-gallery">
+                                        <a href="{{ asset('images/gallery-1.jpg') }}" data-cursor-text="View">
+                                            <figure class="image-anime">
+                                                <img src="{{ asset('images/gallery-1.jpg') }}" alt="">
+                                            </figure>
+                                        </a>
+                                    </div>
+                                    <!-- Image Gallery end -->
+                                </div>
+                                <div class="swiper-slide">
+                                    <!-- Image Gallery start -->
+                                    <div class="photo-gallery">
+                                        <a href="{{ asset('images/gallery-2.jpg') }}" data-cursor-text="View">
+                                            <figure class="image-anime">
+                                                <img src="{{ asset('images/gallery-2.jpg') }}" alt="">
+                                            </figure>
+                                        </a>
+                                    </div>
+                                    <!-- Image Gallery end -->
+                                </div>
+                                <div class="swiper-slide">
+                                    <!-- Image Gallery start -->
+                                    <div class="photo-gallery">
+                                        <a href="{{ asset('images/gallery-3.jpg') }}" data-cursor-text="View">
+                                            <figure class="image-anime">
+                                                <img src="{{ asset('images/gallery-3.jpg') }}" alt="">
+                                            </figure>
+                                        </a>
+                                    </div>
+                                    <!-- Image Gallery end -->
+                                </div>
+                                <div class="swiper-slide">
+                                    <!-- Image Gallery start -->
+                                    <div class="photo-gallery">
+                                        <a href="{{ asset('images/gallery-4.jpg') }}" data-cursor-text="View">
+                                            <figure class="image-anime">
+                                                <img src="{{ asset('images/gallery-4.jpg') }}" alt="">
+                                            </figure>
+                                        </a>
+                                    </div>
+                                    <!-- Image Gallery end -->
+                                </div>
+                                <div class="swiper-slide">
+                                    <!-- Image Gallery start -->
+                                    <div class="photo-gallery">
+                                        <a href="{{ asset('images/gallery-5.jpg') }}" data-cursor-text="View">
+                                            <figure class="image-anime">
+                                                <img src="{{ asset('images/gallery-5.jpg') }}" alt="">
+                                            </figure>
+                                        </a>
+                                    </div>
+                                    <!-- Image Gallery end -->
+                                </div>
+                                <div class="swiper-slide">
+                                    <!-- Image Gallery start -->
+                                    <div class="photo-gallery">
+                                        <a href="{{ asset('images/gallery-6.jpg') }}" data-cursor-text="View">
+                                            <figure class="image-anime">
+                                                <img src="{{ asset('images/gallery-6.jpg') }}" alt="">
+                                            </figure>
+                                        </a>
+                                    </div>
+                                    <!-- Image Gallery end -->
+                                </div>
+                                </div>
+                        </div>
+                        <div class="photo-gallery-pagination"></div>
+                    </div>
+                    <!-- Photo Gallery Slider End -->
+                </div>
+
+                <div class="col-lg-12">
+                    <!-- Photo Gallery Footer List Start -->
+                    <div class="photo-gallery-footer-list wow fadeInUp" data-wow-delay="0.2s" style="animation-delay: 0.2s;">
+                        <ul>
+                            <li>
+<img src="{{ asset('images/icon-photo-gallery-1.svg') }}" alt="">Premium Quality Ingredients</li>
+                            <li>
+<img src="{{ asset('images/icon-photo-gallery-2.svg') }}" alt="">Fast &amp; Reliable Catering</li>
+                            <li>
+<img src="{{ asset('images/icon-photo-gallery-3.svg') }}" alt="">Trusted by 1000+ Customers</li>
+                        </ul>
+                    </div>
+                    <!-- Photo Gallery Footer List End -->
+                </div>
+            </div>
+        </div>
+    </div>
+
+<div class="our-pricing">
+        <div class="container">
+            <div class="row section-row">
+                <div class="col-lg-12">
+                    <!-- Section Title Start -->
+                    <div class="section-title section-title-center">
+                        <span class="section-sub-title wow fadeInUp">Pricing Plan</span>
+                        <h2 class="text-anime-style-3" data-cursor="-opaque">Flexible catering packages for every event</h2>
+                    </div>
+                    <!-- Section Title End -->
+                </div>
+            </div>
+
+            <div class="row">
+                <div class="col-xl-4 col-md-6">
+                    <!-- Pricing Item Start -->
+                    <div class="pricing-item wow fadeInUp">
+                        <div class="pricing-item-header">
+                            <div class="icon-box">
+                                <img src="{{ asset('images/icon-pricing-item-1.svg') }}" alt="">
+                            </div>
+                            <div class="pricing-item-content">
+                                <h2>Basic Package</h2>
+                                <p>Perfect for simple occasions.</p>
+                            </div>
+                            <div class="pricing-item-price">
+                                <h2>$299<sub>/Person</sub>
+</h2>
+                            </div>   
+                        </div>
+                        <div class="pricing-item-body">
+                            <div class="pricing-item-list">
+                                <h3>What's Included:</h3>
+                                <ul>
+                                    <li>2 Starters</li>
+                                    <li>2 Veg Dishes</li>
+                                    <li>Rice / Pulao</li>
+                                    <li>Salad &amp; Pickle</li>
+                                </ul>
+                            </div>
+                            <div class="pricing-item-btn">
+                                <a href="{{ route('contact') }}" class="btn-default">Get Started with plan</a>
+                            </div>
+                        </div>
+                    </div>
+                    <!-- Pricing Item End -->
+                </div>
+
+                <div class="col-xl-4 col-md-6">
+                    <!-- Pricing Item Start -->
+                    <div class="pricing-item wow fadeInUp" data-wow-delay="0.2s" style="animation-delay: 0.2s;">
+                        <div class="pricing-item-header">
+                            <div class="icon-box">
+                                <img src="{{ asset('images/icon-pricing-item-2.svg') }}" alt="">
+                            </div>
+                            <div class="pricing-item-content">
+                                <h2>Standard Package</h2>
+                                <p>Perfect for simple occasions.</p>
+                            </div>
+                            <div class="pricing-item-price">
+                                <h2>$499<sub>/Person</sub>
+</h2>
+                            </div>   
+                        </div>
+                        <div class="pricing-item-body">
+                            <div class="pricing-item-list">
+                                <h3>What's Included:</h3>
+                                <ul>
+                                    <li>2 Starters</li>
+                                    <li>2 Veg Dishes</li>
+                                    <li>Rice / Pulao</li>
+                                    <li>Salad &amp; Pickle</li>
+                                </ul>
+                            </div>
+                            <div class="pricing-item-btn">
+                                <a href="{{ route('contact') }}" class="btn-default">Get Started with plan</a>
+                            </div>
+                        </div>
+                    </div>
+                    <!-- Pricing Item End -->
+                </div>
+
+                <div class="col-xl-4 col-md-6">
+                    <!-- Pricing Item Start -->
+                    <div class="pricing-item wow fadeInUp" data-wow-delay="0.4s" style="animation-delay: 0.4s;">
+                        <div class="pricing-item-header">
+                            <div class="icon-box">
+                                <img src="{{ asset('images/icon-pricing-item-3.svg') }}" alt="">
+                            </div>
+                            <div class="pricing-item-content">
+                                <h2>Premium Package</h2>
+                                <p>Perfect for simple occasions.</p>
+                            </div>
+                            <div class="pricing-item-price">
+                                <h2>$799<sub>/Person</sub>
+</h2>
+                            </div>   
+                        </div>
+                        <div class="pricing-item-body">
+                            <div class="pricing-item-list">
+                                <h3>What's Included:</h3>
+                                <ul>
+                                    <li>2 Starters</li>
+                                    <li>2 Veg Dishes</li>
+                                    <li>Rice / Pulao</li>
+                                    <li>Salad &amp; Pickle</li>
+                                </ul>
+                            </div>
+                            <div class="pricing-item-btn">
+                                <a href="{{ route('contact') }}" class="btn-default">Get Started with plan</a>
+                            </div>
+                        </div>
+                    </div>
+                    <!-- Pricing Item End -->
+                </div>
+
+                <div class="col-lg-12">
+                    <!-- Pricing Benifit List Start -->
+                    <div class="pricing-benefit-list wow fadeInUp" data-wow-delay="0.6s" style="animation-delay: 0.6s;">
+                        <ul>
+                            <li>
+<img src="{{ asset('images/icon-pricing-benefit-1.svg') }}" alt="">Premium Quality Ingredients</li>
+                            <li>
+<img src="{{ asset('images/icon-pricing-benefit-2.svg') }}" alt="">Fast &amp; Reliable Catering</li>
+                            <li>
+<img src="{{ asset('images/icon-pricing-benefit-3.svg') }}" alt="">Trusted by 1000+ Customers</li>
+                        </ul>
+                    </div>
+                    <!-- Pricing Benifit List End -->
+                </div>
+            </div>
+        </div>
+    </div>
+
+<div class="our-faqs dark-section">
+        <div class="container">
+            <div class="row">
+                <div class="col-xl-5">
+                    <!-- FAQS Content Start -->
+                    <div class="faqs-content">
+                        <!-- Section Title Start -->
+                        <div class="section-title">
+                            <span class="section-sub-title wow fadeInUp">Frequently Asked Questions</span>
+                            <h2 class="text-anime-style-3" data-cursor="-opaque">Everything you need to know about catering</h2>
+                        </div>
+                        <!-- Section Title End -->
+
+                        <!-- FAQS Image Box Start -->
+                        <div class="faqs-image-box wow fadeInUp" data-wow-delay="0.2s" style="animation-delay: 0.2s;">
+                            <!-- FAQS Image Start -->
+                            <div class="faqs-image">
+                                <figure class="image-anime">
+                                    <img src="{{ asset('images/our-faqs-image.jpg') }}" alt="">
+                                </figure>
+                            </div>
+                            <!-- FAQS Image End -->
+
+                            <!-- FAQS CTA Box Start -->
+                            <div class="faqs-cta-box">
+                                <!-- FAQS CTA Title Start -->
+                                <div class="faqs-cta-title">
+                                    <h3>Contact Information</h3>
+                                </div>
+                                <!-- FAQS CTA Title End -->
+
+                                <!-- FAQS CTA Item List Start -->
+                                <div class="faqs-cta-item-list">
+                                    <!-- FAQS CTA Item Start -->
+                                    <div class="faqs-cta-item">
+                                        <div class="icon-box">
+                                            <img src="{{ asset('images/icon-phone-white.svg') }}" alt="">
+                                        </div>
+                                        <div class="faqs-cta-item-content">
+                                            <p>Phone number</p>
+                                            <h3><a href="tel:123546789">+91 9958585172</a></h3>
+                                        </div>
+                                    </div>
+                                    <!-- FAQS CTA Item End -->
+                                </div>
+                                <!-- FAQS CTA Item List End -->
+                            </div>
+                            <!-- FAQS CTA Box End -->
+                        </div>
+                        <!-- FAQS Image Box End -->
+                    </div>
+                    <!-- FAQS Content End -->
+                </div>
+
+                <div class="col-xl-7">
+                    <!-- FAQ Accordion Start -->
+                    <div class="faq-accordion" id="accordion">
+                        <!-- FAQ Item Start -->
+                        <div class="accordion-item wow fadeInUp">
+                            <h2 class="accordion-header" id="heading1">
+                                <button class="accordion-button" type="button" data-bs-toggle="collapse" data-bs-target="#collapse1" aria-expanded="false" aria-controls="collapse1">
+                                    Do you offer customized catering menus?
+                                </button>
+                            </h2>
+                            <div id="collapse1" class="accordion-collapse collapse show" role="region" aria-labelledby="heading1" data-bs-parent="#accordion">
+                                <div class="accordion-body">
+                                    <p>Yes, we provide fully customizable menus tailored to your event type, guest preferences, and budget requirements. Our team works closely with you to understand your vision, dietary needs, and cuisine preferences.</p>
+                                </div>
+                            </div>
+                        </div>
+                        <!-- FAQ Item End -->
+
+                        <!-- FAQ Item Start -->
+                        <div class="accordion-item wow fadeInUp" data-wow-delay="0.2s" style="animation-delay: 0.2s;">
+                            <h2 class="accordion-header" id="heading2">
+                                <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#collapse2" aria-expanded="true" aria-controls="collapse2">
+                                    How early should I book your catering services?
+                                </button>
+                            </h2>
+                            <div id="collapse2" class="accordion-collapse collapse" role="region" aria-labelledby="heading2" data-bs-parent="#accordion">
+                                <div class="accordion-body">
+                                    <p>Yes, we provide fully customizable menus tailored to your event type, guest preferences, and budget requirements. Our team works closely with you to understand your vision, dietary needs, and cuisine preferences.</p>
+                                </div>
+                            </div>
+                        </div>
+                        <!-- FAQ Item End -->
+
+                        <!-- FAQ Item Start -->
+                        <div class="accordion-item wow fadeInUp" data-wow-delay="0.4s" style="animation-delay: 0.4s;">
+                            <h2 class="accordion-header" id="heading3">
+                                <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#collapse3" aria-expanded="false" aria-controls="collapse3">
+                                    Do you provide staff for serving and setup?
+                                </button>
+                            </h2>
+                            <div id="collapse3" class="accordion-collapse collapse" role="region" aria-labelledby="heading3" data-bs-parent="#accordion">
+                                <div class="accordion-body">
+                                    <p>Yes, we provide fully customizable menus tailored to your event type, guest preferences, and budget requirements. Our team works closely with you to understand your vision, dietary needs, and cuisine preferences.</p>
+                                </div>
+                            </div>
+                        </div>
+                        <!-- FAQ Item End -->
+
+                        <!-- FAQ Item Start -->
+                        <div class="accordion-item wow fadeInUp" data-wow-delay="0.6s" style="animation-delay: 0.6s;">
+                            <h2 class="accordion-header" id="heading4">
+                                <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#collapse4" aria-expanded="false" aria-controls="collapse4">
+                                    What types of events do you cater?
+                                </button>
+                            </h2>
+                            <div id="collapse4" class="accordion-collapse collapse" role="region" aria-labelledby="heading4" data-bs-parent="#accordion">
+                                <div class="accordion-body">
+                                    <p>Yes, we provide fully customizable menus tailored to your event type, guest preferences, and budget requirements. Our team works closely with you to understand your vision, dietary needs, and cuisine preferences.</p>
+                                </div>
+                            </div>
+                        </div>
+                        <!-- FAQ Item End -->
+
+                        <!-- FAQ Item Start -->
+                        <div class="accordion-item wow fadeInUp" data-wow-delay="0.8s" style="animation-delay: 0.8s;">
+                            <h2 class="accordion-header" id="heading5">
+                                <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#collapse5" aria-expanded="false" aria-controls="collapse5">
+                                    Do you offer vegetarian and vegan options?
+                                </button>
+                            </h2>
+                            <div id="collapse5" class="accordion-collapse collapse" role="region" aria-labelledby="heading5" data-bs-parent="#accordion">
+                                <div class="accordion-body">
+                                    <p>Yes, we provide fully customizable menus tailored to your event type, guest preferences, and budget requirements. Our team works closely with you to understand your vision, dietary needs, and cuisine preferences.</p>
+                                </div>
+                            </div>
+                        </div>
+                        <!-- FAQ Item End -->
+                    </div>
+                    <!-- FAQ Accordion End -->
+                </div>
+            </div>
+        </div>
+    </div>
+
+<div class="our-blog">
+        <div class="container">
+            <div class="row section-row">
+                <div class="col-lg-12">
+                    <!-- Section Title Start -->
+                    <div class="section-title section-title-center">
+                        <span class="section-sub-title wow fadeInUp">Our blog</span>
+                        <h2 class="text-anime-style-3" data-cursor="-opaque">Latest catering tips ideas and food inspirations</h2>
+                    </div>
+                    <!-- Section Title End -->
+                </div>
+            </div>
+
+            <div class="row">
+                <div class="col-xl-4 col-md-6">
+                    <!-- Post Item Start -->
+                    <div class="post-item wow fadeInUp">
+                        <div class="post-featured-image">
+                            <a href="{{ route('blog.single') }}" data-cursor-text="View">
+                                <figure>
+                                    <img src="{{ asset('images/post-1.jpg') }}" alt="">
+                                </figure>
+                            </a>
+                        </div>
+                        <div class="post-item-body">
+                            <div class="post-item-content">
+                                <h2><a href="{{ route('blog.single') }}">How To Choose The Perfect Catering Menu For Your Special Event</a></h2>
+                            </div>
+                            <div class="post-item-btn">
+                                <a href="{{ route('blog.single') }}" class="readmore-btn">Read More</a>
+                            </div>
+                        </div>
+                    </div>
+                    <!-- Post Item End -->
+                </div>
+
+                <div class="col-xl-4 col-md-6">
+                    <!-- Post Item Start -->
+                    <div class="post-item wow fadeInUp" data-wow-delay="0.2s" style="animation-delay: 0.2s;">
+                        <div class="post-featured-image">
+                            <a href="{{ route('blog.single') }}" data-cursor-text="View">
+                                <figure>
+                                    <img src="{{ asset('images/post-2.jpg') }}" alt="">
+                                </figure>
+                            </a>
+                        </div>
+                        <div class="post-item-body">
+                            <div class="post-item-content">
+                                <h2><a href="{{ route('blog.single') }}">Top Food Trends For Modern Events And Grand Celebrations</a></h2>
+                            </div>
+                            <div class="post-item-btn">
+                                <a href="{{ route('blog.single') }}" class="readmore-btn">Read More</a>
+                            </div>
+                        </div>
+                    </div>
+                    <!-- Post Item End -->
+                </div>
+
+                <div class="col-xl-4 col-md-6">
+                    <!-- Post Item Start -->
+                    <div class="post-item wow fadeInUp" data-wow-delay="0.4s" style="animation-delay: 0.4s;">
+                        <div class="post-featured-image">
+                            <a href="{{ route('blog.single') }}" data-cursor-text="View">
+                                <figure>
+                                    <img src="{{ asset('images/post-3.jpg') }}" alt="">
+                                </figure>
+                            </a>
+                        </div>
+                        <div class="post-item-body">
+                            <div class="post-item-content">
+                                <h2><a href="{{ route('blog.single') }}">Essential Tips For Planning A Stress-Free Event Catering Experience</a></h2>
+                            </div>
+                            <div class="post-item-btn">
+                                <a href="{{ route('blog.single') }}" class="readmore-btn">Read More</a>
+                            </div>
+                        </div>
+                    </div>
+                    <!-- Post Item End -->
+                </div>
+            </div>
+        </div>
+    </div>
+
+@endsection
