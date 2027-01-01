@@ -12,6 +12,7 @@ Route::get('/', [HomeController::class, 'index'])->name('home');
 // Content Pages
 Route::get('/about', [PageController::class, 'about'])->name('about');
 Route::get('/services', [PageController::class, 'services'])->name('services');
+Route::get('/services/{slug}', [PageController::class, 'serviceSingle'])->name('service.show');
 Route::get('/service-single', [PageController::class, 'serviceSingle'])->name('service.single');
 Route::get('/blog', [PageController::class, 'blog'])->name('blog');
 Route::get('/blog-single', [PageController::class, 'blogSingle'])->name('blog.single');

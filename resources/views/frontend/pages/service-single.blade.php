@@ -1,6 +1,6 @@
 @extends('layouts.frontend')
 
-@section('title', 'Service Details | Satvik Catering')
+@section('title', $service['title'] . ' | Satvik Catering')
 
 @section('content')
 <div class="page-header dark-section parallaxie">
@@ -9,12 +9,12 @@
                 <div class="col-lg-12">
                     <!-- Page Header Box Start -->
                     <div class="page-header-box">
-                        <h1 class="text-anime-style-3" data-cursor="-opaque">Wedding catering</h1>
+                        <h1 class="text-anime-style-3" data-cursor="-opaque">{{ $service['title'] }}</h1>
                         <nav class="wow fadeInUp">
                             <ol class="breadcrumb">
                                 <li class="breadcrumb-item"><a href="{{ route('home') }}">Home</a></li>
                                 <li class="breadcrumb-item"><a href="{{ route('services') }}">Services</a></li>
-                                <li class="breadcrumb-item active" aria-current="page">Wedding Catering</li>
+                                <li class="breadcrumb-item active" aria-current="page">{{ $service['title'] }}</li>
                             </ol>
                         </nav>
                     </div>
@@ -34,11 +34,9 @@
                         <div class="page-category-list wow fadeInUp">
                             <h2 class="page-category-list-title">Discover Our Services</h2>
                             <ul>
-                                <li><a href="#">Wedding Catering</a></li>
-                                <li><a href="#">Corporate Catering</a></li>
-                                <li><a href="#">Private Party Catering</a></li>
-                                <li><a href="#">Event &amp; Outdoor Catering</a></li>
-                                <li><a href="#">Buffet Catering</a></li>
+                                @foreach($allServices as $item)
+                                    <li><a href="{{ route('service.show', $item['slug']) }}">{{ $item['title'] }}</a></li>
+                                @endforeach
                             </ul>
                         </div>
                         <!-- Page Category List End -->
@@ -48,7 +46,7 @@
                             <!-- Sidebar CTA Box Header Start -->
                             <div class="sidebar-cta-box-header">
                                 <div class="sidebar-cta-logo">
-                                    <img src="{{ asset('images/logo.svg') }}" alt="">
+                                    <img src="{{ asset('images/satvik catering.png') }}" alt="Satvik Catering">
                                 </div>
                                 <div class="sidebar-cta-title">
                                     <h2>Let's Create Memorable Dining Experiences Together</h2>
@@ -79,15 +77,15 @@
                         <!-- Page Single Image Start -->
                         <div class="page-single-image">
                             <figure class="image-anime reveal">
-                                <img src="{{ asset('images/service-image-1.jpg') }}" alt="">
+                                <img src="{{ asset($service['image']) }}" alt="{{ $service['title'] }}">
                             </figure>
                         </div>
                         <!-- Page Single Image End -->
                         
                         <!-- Service Entry Start -->
                         <div class="service-entry">
-                            <p class="wow fadeInUp">Our wedding catering service is designed to make your special day truly unforgettable. We offer a wide range of delicious cuisines, beautifully presented dishes, and customized menus tailored to your preferences and traditions. From intimate ceremonies to grand celebrations,</p>
-                            <p class="wow fadeInUp" data-wow-delay="0.2s" style="animation-delay: 0.2s;">our experienced chefs and dedicated team ensure every detail is handled with perfection. With a focus on quality, taste, and seamless service, we create a dining experience that delights</p>
+                            <p class="wow fadeInUp">{{ $service['intro_1'] }}</p>
+                            <p class="wow fadeInUp" data-wow-delay="0.2s" style="animation-delay: 0.2s;">{{ $service['intro_2'] }}</p>
 
                             <!-- Service Why Choose Box Start -->
                             <div class="service-why-choose-box">
@@ -135,8 +133,8 @@
 
                             <!-- Service Planning Box Start -->
                             <div class="service-planning-box">
-                                <h2 class="text-anime-style-3">Custom Menu Planning</h2>
-                                <p class="wow fadeInUp">Every event is unique, and your menu should be too. Our custom menu planning service allows you to create a dining experience that perfectly matches your taste, theme, and budget. We work closely with you to understand your preferences,</p>
+                                <h2 class="text-anime-style-3">{{ $service['planning_title'] }}</h2>
+                                <p class="wow fadeInUp">{{ $service['planning_desc'] }}</p>
                                 
                                 <!-- Service Planning Item List Start -->
                                 <div class="service-planning-item-list">

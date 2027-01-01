@@ -1037,7 +1037,7 @@
                                 <p>Perfect for simple occasions.</p>
                             </div>
                             <div class="pricing-item-price">
-                                <h2>$299<sub>/Person</sub>
+                                <h2>TBD<sub>/Person</sub>
 </h2>
                             </div>   
                         </div>
@@ -1071,7 +1071,7 @@
                                 <p>Perfect for simple occasions.</p>
                             </div>
                             <div class="pricing-item-price">
-                                <h2>$499<sub>/Person</sub>
+                                <h2>TBD<sub>/Person</sub>
 </h2>
                             </div>   
                         </div>
@@ -1105,7 +1105,7 @@
                                 <p>Perfect for simple occasions.</p>
                             </div>
                             <div class="pricing-item-price">
-                                <h2>$799<sub>/Person</sub>
+                                <h2>TBD<sub>/Person</sub>
 </h2>
                             </div>   
                         </div>

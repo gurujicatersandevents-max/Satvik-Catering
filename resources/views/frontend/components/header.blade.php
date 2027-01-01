@@ -22,21 +22,6 @@
 <a class="nav-link" href="{{ route('services') }}">Services</a></li>
                                 <li class="nav-item"><a class="nav-link" href="{{ route('pricing') }}">Packages</a></li>
                                 <li class="nav-item"><a class="nav-link" href="{{ route('blog') }}">Blog</a></li>
-                                <li class="nav-item submenu">
-<a class="nav-link" href="#">Pages</a>
-                                    <ul>
-                                        <li class="nav-item"><a class="nav-link" href="{{ route('service.single') }}">Service Details</a></li>
-                                        <li class="nav-item"><a class="nav-link" href="{{ route('blog.single') }}">Blog Details</a></li>
-                                        <li class="nav-item"><a class="nav-link" href="{{ route('chef') }}">Our Chefs</a></li>
-                                        <li class="nav-item"><a class="nav-link" href="{{ route('chef.single') }}">Chef Details</a></li>
-                                        <li class="nav-item"><a class="nav-link" href="{{ route('pricing') }}">Pricing Plan</a></li>
-                                        <li class="nav-item"><a class="nav-link" href="{{ route('testimonials') }}">Testimonials</a></li>
-                                        <li class="nav-item"><a class="nav-link" href="{{ route('image.gallery') }}">Image Gallery</a></li>
-                                        <li class="nav-item"><a class="nav-link" href="{{ route('video.gallery') }}">Video Gallery</a></li>
-                                        <li class="nav-item"><a class="nav-link" href="{{ route('faqs') }}">FAQs</a></li>
-                                        <li class="nav-item"><a class="nav-link" href="{{ route('not-found') }}">404</a></li>
-                                    </ul>
-                                </li>
                                 <li class="nav-item"><a class="nav-link" href="{{ route('contact') }}">Contact Us</a></li>
                             </ul>
                         </div>

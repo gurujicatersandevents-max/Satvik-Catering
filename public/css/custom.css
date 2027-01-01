@@ -1373,17 +1373,62 @@ header.main-header .header-sticky.active{
 }
 
 .section-footer-text p a{
+	position: relative;
 	display: inline-block;
+	font-family: var(--accent-font);
+	font-size: 18px;
 	font-weight: 700;
+	line-height: 1em;
 	text-transform: capitalize;
-	text-decoration: underline;
-	text-underline-offset: 3px;
-	color: var(--accent-color);
-	transition: all 0.3s ease-in-out;
+	text-decoration: none;
+	color: var(--deep-forest-green);
+	background: var(--accent-color);
+	border-radius: 30px;
+	padding: 16px 55px 16px 24px;
+	margin: 4px 6px;
+	overflow: hidden;
+	transition: all 0.4s ease-in-out;
+	z-index: 1;
+}
+
+.section-footer-text p a::before{
+	content: '';
+	position: absolute;
+	top: 50%;
+	right: 5px;
+	width: 40px;
+	height: 40px;
+	transform: translateY(-50%);
+	background-color: var(--bg-color);
+	border-radius: 50%;
+	background-image: url('../images/arrow-primary.svg');
+	background-repeat: no-repeat;
+	background-position: center center;
+	background-size: 16px auto;
+	transition: all 0.4s ease-in-out;
+}
+
+.section-footer-text p a::after{
+	content: '';
+	position: absolute;
+	top: 0;
+	right: 0;
+	bottom: 0;
+	width: 0;
+	height: 100%;
+	background: var(--primary-forest-green);
+	transition: all 0.4s ease-in-out;
+	z-index: -1;
 }
 
 .section-footer-text p a:hover{
-	color: var(--primary-color);
+	color: var(--white-color);
+}
+
+.section-footer-text p a:hover::after{
+	right: auto;
+	left: 0;
+	width: 100%;
 }
 
 .section-footer-text ul{
@@ -1476,11 +1521,20 @@ header.main-header .header-sticky.active{
 }
 
 .dark-section .section-footer-text p a{
-	color: var(--accent-color);
+	color: var(--deep-forest-green);
+}
+
+.dark-section .section-footer-text p a::after{
+	background: var(--bg-color);
 }
 
 .dark-section .section-footer-text p a:hover{
-	color: var(--white-color);
+	color: var(--deep-forest-green);
+}
+
+.dark-section .section-footer-text p a:hover::before{
+	background-color: var(--accent-color);
+	background-image: url('../images/arrow-primary.svg');
 }
 
 .dark-section .section-footer-text ul li{

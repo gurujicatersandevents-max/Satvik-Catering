@@ -30,14 +30,14 @@
                     <!-- Service Item Start -->
                     <div class="service-item wow fadeInUp">
                         <div class="service-item-image">
-                            <a href="{{ route('service.single') }}" data-cursor-text="View">
+                            <a href="{{ route('service.show', 'wedding-catering') }}" data-cursor-text="View">
                                 <figure class="image-anime">
                                     <img src="{{ asset('images/service-image-1.jpg') }}" alt="">
                                 </figure>
                             </a>
                         </div>
                         <div class="service-item-content">
-                            <h2><a href="{{ route('service.single') }}">Luxury Wedding Catering</a></h2> 
+                            <h2><a href="{{ route('service.show', 'wedding-catering') }}">Luxury Wedding Catering</a></h2> 
                             <p>Delicious catering tailored for every special event</p>
                         </div>
                     </div>
@@ -48,14 +48,14 @@
                     <!-- Service Item Start -->
                     <div class="service-item wow fadeInUp" data-wow-delay="0.2s" style="animation-delay: 0.2s;">
                         <div class="service-item-image">
-                            <a href="{{ route('service.single') }}" data-cursor-text="View">
+                            <a href="{{ route('service.show', 'corporate-catering') }}" data-cursor-text="View">
                                 <figure class="image-anime">
                                     <img src="{{ asset('images/service-image-2.jpg') }}" alt="">
                                 </figure>
                             </a>
                         </div>
                         <div class="service-item-content">
-                            <h2><a href="{{ route('service.single') }}">Premium Corporate Catering</a></h2> 
+                            <h2><a href="{{ route('service.show', 'corporate-catering') }}">Premium Corporate Catering</a></h2> 
                             <p>Professional catering solutions for conferences, and events.</p>
                         </div>
                     </div>
@@ -66,14 +66,14 @@
                     <!-- Service Item Start -->
                     <div class="service-item wow fadeInUp" data-wow-delay="0.4s" style="animation-delay: 0.4s;">
                         <div class="service-item-image">
-                            <a href="{{ route('service.single') }}" data-cursor-text="View">
+                            <a href="{{ route('service.show', 'private-party-catering') }}" data-cursor-text="View">
                                 <figure class="image-anime">
                                     <img src="{{ asset('images/service-image-3.jpg') }}" alt="">
                                 </figure>
                             </a>
                         </div>
                         <div class="service-item-content">
-                            <h2><a href="{{ route('service.single') }}">Private Party Catering</a></h2> 
+                            <h2><a href="{{ route('service.show', 'private-party-catering') }}">Private Party Catering</a></h2> 
                             <p>Perfect for anniversaries, and family events options.</p>
                         </div>
                     </div>
@@ -84,14 +84,14 @@
                     <!-- Service Item Start -->
                     <div class="service-item wow fadeInUp" data-wow-delay="0.6s" style="animation-delay: 0.6s;">
                         <div class="service-item-image">
-                            <a href="{{ route('service.single') }}" data-cursor-text="View">
+                            <a href="{{ route('service.show', 'event-outdoor-catering') }}" data-cursor-text="View">
                                 <figure class="image-anime">
                                     <img src="{{ asset('images/service-image-4.jpg') }}" alt="">
                                 </figure>
                             </a>
                         </div>
                         <div class="service-item-content">
-                            <h2><a href="{{ route('service.single') }}">Event &amp; Outdoor Catering</a></h2> 
+                            <h2><a href="{{ route('service.show', 'event-outdoor-catering') }}">Event &amp; Outdoor Catering</a></h2> 
                             <p>Complete catering setup for large event, and celebrations.</p>
                         </div>
                     </div>
@@ -102,14 +102,14 @@
                     <!-- Service Item Start -->
                     <div class="service-item wow fadeInUp" data-wow-delay="0.8s" style="animation-delay: 0.8s;">
                         <div class="service-item-image">
-                            <a href="{{ route('service.single') }}" data-cursor-text="View">
+                            <a href="{{ route('service.show', 'buffet-catering') }}" data-cursor-text="View">
                                 <figure class="image-anime">
                                     <img src="{{ asset('images/service-image-5.jpg') }}" alt="">
                                 </figure>
                             </a>
                         </div>
                         <div class="service-item-content">
-                            <h2><a href="{{ route('service.single') }}">Buffet Catering</a></h2> 
+                            <h2><a href="{{ route('service.show', 'buffet-catering') }}">Buffet Catering</a></h2> 
                             <p>Well-organized buffet setups with a wide variety of dishes for guests.</p>
                         </div>
                     </div>
@@ -120,14 +120,14 @@
                     <!-- Service Item Start -->
                     <div class="service-item wow fadeInUp" data-wow-delay="1s" style="animation-delay: 1s;">
                         <div class="service-item-image">
-                            <a href="{{ route('service.single') }}" data-cursor-text="View">
+                            <a href="{{ route('service.show', 'live-food-stations') }}" data-cursor-text="View">
                                 <figure class="image-anime">
                                     <img src="{{ asset('images/service-image-6.jpg') }}" alt="">
                                 </figure>
                             </a>
                         </div>
                         <div class="service-item-content">
-                            <h2><a href="{{ route('service.single') }}">Live Food Stations</a></h2> 
+                            <h2><a href="{{ route('service.show', 'live-food-stations') }}">Live Food Stations</a></h2> 
                             <p>Interactive live counters like chaat, BBQ, pasta, or dosa stations.</p>
                         </div>
                     </div>
@@ -138,14 +138,14 @@
                     <!-- Service Item Start -->
                     <div class="service-item wow fadeInUp" data-wow-delay="1.2s" style="animation-delay: 1.2s;">
                         <div class="service-item-image">
-                            <a href="{{ route('service.single') }}" data-cursor-text="View">
+                            <a href="{{ route('service.show', 'beverage-catering') }}" data-cursor-text="View">
                                 <figure class="image-anime">
                                     <img src="{{ asset('images/service-image-7.jpg') }}" alt="">
                                 </figure>
                             </a>
                         </div>
                         <div class="service-item-content">
-                            <h2><a href="{{ route('service.single') }}">Beverage Catering</a></h2> 
+                            <h2><a href="{{ route('service.show', 'beverage-catering') }}">Beverage Catering</a></h2> 
                             <p>Specialized dessert and refreshing drinks for every occasion.</p>
                         </div>
                     </div>
@@ -156,14 +156,14 @@
                     <!-- Service Item Start -->
                     <div class="service-item wow fadeInUp" data-wow-delay="1.4s" style="animation-delay: 1.4s;">
                         <div class="service-item-image">
-                            <a href="{{ route('service.single') }}" data-cursor-text="View">
+                            <a href="{{ route('service.show', 'meal-distribution') }}" data-cursor-text="View">
                                 <figure class="image-anime">
                                     <img src="{{ asset('images/service-image-8.jpg') }}" alt="">
                                 </figure>
                             </a>
                         </div>
                         <div class="service-item-content">
-                            <h2><a href="{{ route('service.single') }}">Meal Distribution</a></h2> 
+                            <h2><a href="{{ route('service.show', 'meal-distribution') }}">Meal Distribution</a></h2> 
                             <p>Customized menus for vegan, vegetarian, and needs.</p>
                         </div>
                     </div>

@@ -96,7 +96,10 @@
                                 <li><a href="{{ route('home') }}">Home</a></li>
                                 <li><a href="{{ route('about') }}">About Us</a></li>
                                 <li><a href="{{ route('services') }}">Services</a></li>
-                                <li><a href="{{ route('chef') }}">Chefs</a></li>
+                                <li><a href="{{ route('testimonials') }}">Testimonials</a></li>
+                                <li><a href="{{ route('image.gallery') }}">Image Gallery</a></li>
+                                <li><a href="{{ route('video.gallery') }}">Video Gallery</a></li>
+                                <li><a href="{{ route('faqs') }}">FAQs</a></li>
                                 <li><a href="{{ route('contact') }}">Contact</a></li>
                             </ul>
                         </div>
@@ -106,11 +109,11 @@
                         <div class="footer-links">
                             <h2>Our Services</h2>
                             <ul>
-                                <li><a href="{{ route('service.single') }}">Wedding Catering</a></li>
-                                <li><a href="{{ route('service.single') }}">Corporate Catering</a></li>
-                                <li><a href="{{ route('service.single') }}">Private Party Catering</a></li>
-                                <li><a href="{{ route('service.single') }}">Meal Distribution</a></li>
-                                <li><a href="{{ route('service.single') }}">Beverage Catering</a></li>
+                                <li><a href="{{ route('service.show', 'wedding-catering') }}">Wedding Catering</a></li>
+                                <li><a href="{{ route('service.show', 'corporate-catering') }}">Corporate Catering</a></li>
+                                <li><a href="{{ route('service.show', 'private-party-catering') }}">Private Party Catering</a></li>
+                                <li><a href="{{ route('service.show', 'meal-distribution') }}">Meal Distribution</a></li>
+                                <li><a href="{{ route('service.show', 'beverage-catering') }}">Beverage Catering</a></li>
                             </ul>
                         </div>
                         <!-- Footer Links End -->
